@@ -1,0 +1,15 @@
+# Ignore raw data
+data/
+ref/
+results/
+
+# Logs
+*.log
+*.out
+*.err
+
+# STAR temporary files
+*_STARtmp/
+
+# System files
+.DS_Store
